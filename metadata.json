@@ -1,0 +1,7 @@
+{
+  "name": "Prepajob",
+  "description": "An AI-powered voice interview preparation assistant that helps you practice based on your CV.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
